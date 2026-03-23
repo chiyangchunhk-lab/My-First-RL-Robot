@@ -1,0 +1,20 @@
+# 1. IDE 与 Python 自动生成的缓存 (绝对不能传)
+.idea/
+__pycache__/
+
+# 2. 强化学习产生的海量日志与数据看板
+MUJOCO_LOG.TXT
+logs/
+*tensorboard/
+
+# 3. 训练好的模型权重与归一化数据 (体积太大)
+*.zip
+*.pkl
+models_ckpt/
+
+# 4. 第三方物理引擎的庞大依赖库 (别人可以直接 pip 安装，不需要传)
+mujoco/
+mujoco_menagerie/
+
+# 5. 杂项与截图
+screenshot.png
